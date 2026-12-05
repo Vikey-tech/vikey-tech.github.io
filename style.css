@@ -63,3 +63,30 @@
  .hero-card,.orbit-a,.orbit-b,.float-tag,.gradient-text,.ambient-one,.ambient-two,.status-dot,.bottle-one,.bottle-two,.car-shape,.guitar-icon,.project-visual:after,.hero-card:after{animation:none!important}
  .project-card{transition:none!important}
 }
+
+/* Theme switcher */
+.header-actions{display:flex;align-items:center;gap:14px}
+.theme-toggle{display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--text);font:10px var(--mono);cursor:pointer;transition:background .25s,border-color .25s,transform .25s}
+.theme-toggle:hover{transform:translateY(-2px);border-color:var(--purple)}
+.theme-icon{font-size:15px;color:var(--orange)}
+html[data-theme="light"]{color-scheme:light;--bg:#f7f5f1;--panel:#ffffff;--panel2:#eeeaf5;--text:#211d2b;--muted:#706b7b;--purple:#7953c8;--orange:#c45c36;--line:rgba(40,30,55,.14)}
+html[data-theme="light"] body{background:var(--bg);color:var(--text)}
+html[data-theme="light"] .ambient{opacity:.10}
+html[data-theme="light"] .hero-card{background:linear-gradient(145deg,#fff,#eee8fa);border-color:#7953c855;box-shadow:0 25px 70px #5a477522}
+html[data-theme="light"] .float-tag{background:#fff;border-color:#2d23401c;box-shadow:0 10px 30px #30204418}
+html[data-theme="light"] .orbit{border-color:#7953c833}
+html[data-theme="light"] .orbit-b{border-color:#c45c3633}
+html[data-theme="light"] .project-card{background:#fff;border-color:var(--line);box-shadow:0 10px 35px #34234a0b}
+html[data-theme="light"] .project-card:hover{box-shadow:0 24px 55px #34234a1c}
+html[data-theme="light"] .contact-section{background:radial-gradient(ellipse at 80% 70%,#7953c81a,transparent 55%),#f0edf5}
+html[data-theme="light"] .nav-links{color:var(--muted)}
+html[data-theme="light"] .nav-links.open{background:#fff}
+html[data-theme="light"] .skill-row:hover{background:#7953c80b}
+html[data-theme="light"] .about-mark{color:#ded8e9}
+html[data-theme="light"] .visual-word{color:#ffffff45}
+html[data-theme="light"] .status-dot{background:#259b61}
+html[data-theme="light"] .button-primary{color:#fff}
+html[data-theme="light"] .site-header{border-color:var(--line)}
+html[data-theme="light"] .theme-toggle{background:#fff}
+@media(max-width:760px){.header-actions{gap:8px}.theme-label{display:none}.theme-toggle{width:38px;height:38px;justify-content:center;padding:0}}
+@media(prefers-reduced-motion:reduce){.theme-toggle{transition:none}}
