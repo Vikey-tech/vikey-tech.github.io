@@ -90,3 +90,73 @@ html[data-theme="light"] .site-header{border-color:var(--line)}
 html[data-theme="light"] .theme-toggle{background:#fff}
 @media(max-width:760px){.header-actions{gap:8px}.theme-label{display:none}.theme-toggle{width:38px;height:38px;justify-content:center;padding:0}}
 @media(prefers-reduced-motion:reduce){.theme-toggle{transition:none}}
+
+
+/* LIGHT MODE — separate warm editorial art direction, not an inverted dark theme */
+html[data-theme="light"] body{
+ background-color:#f5f0e7;
+ background-image:radial-gradient(ellipse at 12% 8%,#e8d8bf88 0,transparent 34%),radial-gradient(ellipse at 88% 38%,#d9e5dc88 0,transparent 30%),linear-gradient(180deg,#f8f4ec 0%,#f2eee6 52%,#f8f4ec 100%);
+}
+html[data-theme="light"] .site-header{height:94px;border-bottom:1px solid #cfc4b4}
+html[data-theme="light"] .brand{font-family:Georgia,serif;font-size:36px;letter-spacing:-4px;color:#263b34}
+html[data-theme="light"] .brand span{color:#c36a43}
+html[data-theme="light"] .nav-links{font-size:12px;color:#53645a}
+html[data-theme="light"] .nav-links a:hover{color:#bd603d}
+html[data-theme="light"] .nav-contact{border:1px solid #b8aa98!important;border-radius:30px;padding:12px 19px}
+html[data-theme="light"] .hero{min-height:720px}
+html[data-theme="light"] .eyebrow,html[data-theme="light"] .card-kicker,html[data-theme="light"] .card-foot,html[data-theme="light"] .hero-bottom,html[data-theme="light"] .fact-label,html[data-theme="light"] .project-type,html[data-theme="light"] .visual-label,html[data-theme="light"] .skill-number,html[data-theme="light"] .skill-level{color:#7a7768}
+html[data-theme="light"] .hero h1,html[data-theme="light"] .section-heading h2,html[data-theme="light"] .contact-inner h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-2.8px;color:#253b32}
+html[data-theme="light"] .gradient-text{background:linear-gradient(105deg,#b65d3d 5%,#527966 55%,#b18a4f 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+html[data-theme="light"] .hero-lead{color:#34483e;font-size:21px}
+html[data-theme="light"] .hero-lead span{color:#b65d3d}
+html[data-theme="light"] .hero-note,html[data-theme="light"] .about-copy>p:not(.large-copy),html[data-theme="light"] .project-info p:not(.project-type),html[data-theme="light"] .contact-inner>p:not(.eyebrow),html[data-theme="light"] .section-intro{color:#6d7067}
+html[data-theme="light"] .hero-card{width:285px;height:330px;padding:30px;background:linear-gradient(145deg,#e6d7bd,#f9f3e8 68%);border:1px solid #c8b28e;border-radius:48% 48% 12px 12px;box-shadow:0 24px 55px #6f634522;color:#294237;transform:rotate(0)}
+html[data-theme="light"] .code-mark{color:#527966;text-shadow:none}
+html[data-theme="light"] .hero-card strong{font-family:Georgia,serif;font-weight:500;font-size:29px;color:#294237}
+html[data-theme="light"] .float-tag{background:#fffaf1;color:#4b6454;border:1px solid #d8cbb7;border-radius:3px;box-shadow:0 8px 22px #594b3518}
+html[data-theme="light"] .tag-code{color:#b65d3d}
+html[data-theme="light"] .tag-ai{color:#527966}
+html[data-theme="light"] .orbit{border:1px dashed #8a9b8066}
+html[data-theme="light"] .orbit-b{border-color:#c18c6b66}
+html[data-theme="light"] .about-section,html[data-theme="light"] .skills-section,html[data-theme="light"] .projects-section{border-top:1px solid #d6cbbb}
+html[data-theme="light"] .about-mark{font-family:Georgia,serif;color:#d7c9b3;letter-spacing:-12px}
+html[data-theme="light"] .about-mark span{color:#bd6848}
+html[data-theme="light"] .large-copy{font-family:Georgia,serif;font-size:27px;color:#34483e;line-height:1.45}
+html[data-theme="light"] .about-facts strong{color:#34483e}
+html[data-theme="light"] .skill-list{border-top:1px solid #cfc4b4}
+html[data-theme="light"] .skill-row{border-bottom:1px solid #cfc4b4;padding:27px 14px}
+html[data-theme="light"] .skill-row strong{font-family:Georgia,serif;font-size:21px;color:#30483c}
+html[data-theme="light"] .skill-symbol{color:#b65d3d}
+html[data-theme="light"] .project-grid{gap:28px}
+html[data-theme="light"] .project-card{background:#fffaf2;border:1px solid #d9cdbb;border-radius:2px;box-shadow:0 12px 32px #64543c12}
+html[data-theme="light"] .project-card:hover{border-color:#a58d6c;box-shadow:0 22px 45px #64543c20}
+html[data-theme="light"] .project-visual{border-bottom:1px solid #d9cdbb}
+html[data-theme="light"] .visual-fragrance{background:radial-gradient(circle at 50% 60%,#b7a58b,#6d7969 78%)}
+html[data-theme="light"] .visual-auto{background:radial-gradient(circle at 50% 55%,#8ca39a,#354e48 78%)}
+html[data-theme="light"] .visual-guitar{background:radial-gradient(circle at 50% 55%,#c38b66,#5b4037 78%)}
+html[data-theme="light"] .project-info h3{font-family:Georgia,serif;font-weight:500;font-size:24px;color:#30483c}
+html[data-theme="light"] .project-status{color:#a65336;border-color:#c477594d}
+html[data-theme="light"] .project-link{color:#a65336}
+html[data-theme="light"] .contact-section{background:#29443a;color:#f6f0e5}
+html[data-theme="light"] .contact-inner{position:relative}
+html[data-theme="light"] .contact-inner h2{color:#f6f0e5}
+html[data-theme="light"] .contact-inner .eyebrow,html[data-theme="light"] .contact-inner>p:not(.eyebrow){color:#c9d4c8}
+html[data-theme="light"] .contact-inner .gradient-text{background:linear-gradient(100deg,#e8b78d,#d8d9a9);-webkit-background-clip:text;background-clip:text}
+html[data-theme="light"] .contact-inner .button-primary{background:#e5b88f;color:#263b34}
+html[data-theme="light"] .social-links{color:#d0d9ce}
+html[data-theme="light"] .social-links a:hover{color:#fff}
+html[data-theme="light"] .site-footer{color:#77776b}
+html[data-theme="light"] .site-footer .brand{color:#29443a}
+html[data-theme="light"] .theme-toggle{background:#29443a;color:#fff;border-color:#29443a;border-radius:3px}
+html[data-theme="light"] .theme-icon{color:#e5b88f}
+html[data-theme="light"] .button-primary{background:#bd6848;color:#fff}
+html[data-theme="light"] .ambient-one{background:#b8a17b;opacity:.2}
+html[data-theme="light"] .ambient-two{background:#8ca899;opacity:.2}
+@media(max-width:760px){
+ html[data-theme="light"] .site-header{height:78px}
+ html[data-theme="light"] .nav-links.open{background:#f8f3e9;border:1px solid #d6cbbb}
+ html[data-theme="light"] .hero{min-height:0;padding-top:60px}
+ html[data-theme="light"] .hero-card{width:230px;height:275px;border-radius:46% 46% 10px 10px}
+ html[data-theme="light"] .large-copy{font-size:22px}
+ html[data-theme="light"] .project-info h3{font-size:21px}
+}
