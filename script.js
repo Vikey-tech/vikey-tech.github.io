@@ -6,7 +6,9 @@ menuButton.addEventListener("click", () => {
   menuButton.setAttribute("aria-expanded", String(isOpen));
 });
 
+const currentPage = window.location.pathname.split("/").pop() || "index.html";
 nav.querySelectorAll("a").forEach((link) => {
+  if (link.getAttribute("href") === currentPage) link.setAttribute("aria-current", "page");
   link.addEventListener("click", () => {
     nav.classList.remove("open");
     menuButton.setAttribute("aria-expanded", "false");
