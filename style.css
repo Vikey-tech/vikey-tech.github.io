@@ -261,12 +261,16 @@ html[data-theme="light"] .contact-option:hover{background:#7953c80b}
 .hero-card.portrait-card{width:286px;height:350px;padding:17px;display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;gap:9px;transform:rotate(2deg);border-radius:16px;background:linear-gradient(145deg,#211d32,#13121c);border:1px solid #c3aaff66}
 .portrait-placeholder{display:grid;place-items:center;font:800 3rem var(--sans);letter-spacing:-.08em;color:#c3aaff;background:radial-gradient(circle at 50% 35%,#4b3b6c,#171322 72%)}
 .portrait-photo-light{display:none}
-.portrait-placeholder-dark{display:grid}
+.portrait-photo-dark{display:block}
+.portrait-placeholder-dark{display:none}
 .portrait-card .hero-portrait{width:100%;height:218px;border-radius:10px;border:1px solid #d9c6ff44;box-shadow:0 12px 28px #0005}
 .portrait-card img.hero-portrait{display:none;object-fit:cover;object-position:center 34%}
+.portrait-card img.portrait-photo-dark{display:block;object-position:center 68%}
 .portrait-about-card .about-portrait{width:100%;aspect-ratio:1;display:grid;place-items:center;border-radius:9px;font-size:52px}
 html[data-theme="light"] .portrait-placeholder{color:#527966;background:radial-gradient(circle at 50% 35%,#fffaf1,#d8e0d4 78%)}
 html[data-theme="light"] .portrait-placeholder-dark{display:none}
+html[data-theme="light"] .portrait-card img.portrait-photo-dark,
+html[data-theme="light"] .portrait-about-card img.portrait-photo-dark{display:none}
 html[data-theme="light"] .portrait-card img.portrait-photo-light,
 html[data-theme="light"] .portrait-about-card img.portrait-photo-light{display:block}
 .portrait-card strong{font-size:19px;letter-spacing:-.4px}
@@ -274,6 +278,7 @@ html[data-theme="light"] .portrait-about-card img.portrait-photo-light{display:b
 .portrait-about-section{display:grid;grid-template-columns:250px 1fr;align-items:center;gap:46px;padding-top:15px;padding-bottom:78px}
 .portrait-about-card{width:240px;padding:9px;border:1px solid #c3aaff55;border-radius:15px;background:linear-gradient(145deg,#a78bfa22,#ff9b7012);box-shadow:0 18px 54px #0003;transform:rotate(-2deg);animation:about-photo-float 8s ease-in-out infinite}
 .portrait-about-card img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:9px}
+.portrait-about-card img.portrait-photo-dark{object-position:center 68%}
 .portrait-about-section h2{font-size:clamp(32px,5vw,52px);letter-spacing:-2.5px;margin:12px 0}
 .portrait-about-section .subpage-lead{font-size:14px;margin-bottom:18px}
 html[data-theme="light"] .hero-card.portrait-card{background:linear-gradient(145deg,#fffaf1,#ece2d3);border-color:#b89a77;box-shadow:0 24px 60px #66543c25}
